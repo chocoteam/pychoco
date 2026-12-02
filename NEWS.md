@@ -1,5 +1,6 @@
 # pychoco (unreleased)
 
+- Update to choco-solver 6.0.3 (choco-solver-capi 2.0.3)
 - Update to choco-solver-capi 2.0.2: fix the compilation of the native library with a non-GraalVM JDK
   (`CTypedef` not found, chocoteam/choco-solver-capi#12)
 - `build.sh` builds choco-solver-capi with its own script at the checked-out commit (it no longer pulls),
